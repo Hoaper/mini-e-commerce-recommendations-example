@@ -1,0 +1,69 @@
+# --- OS / Editors ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.code-workspace
+
+# --- Root env/config ---
+.env
+*.env
+.env.*
+
+# --- Logs & Temp ---
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+coverage/
+.cache/
+.tmp/
+
+# --- Frontend (Next.js/Node) ---
+frontend/node_modules/
+frontend/.next/
+frontend/.turbo/
+frontend/.vercel/
+frontend/out/
+frontend/dist/
+frontend/.eslintcache
+frontend/.npmrc
+
+# --- Backend (Python/FastAPI) ---
+backend/__pycache__/
+backend/**/*.py[cod]
+backend/*.pyc
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.ruff_cache/
+backend/.coverage
+backend/htmlcov/
+backend/coverage.xml
+backend/.env
+backend/.venv/
+backend/venv/
+backend/venv*/
+backend/.python-version
+
+# --- Python build artifacts ---
+backend/build/
+backend/dist/
+backend/*.egg-info/
+
+# --- Data / DB dumps (optional) ---
+backend/data/
+*.sqlite
+*.db
+*.db-journal
+
+# --- Misc ---
+*.bak
+*.tmp
+*.orig
+
+
