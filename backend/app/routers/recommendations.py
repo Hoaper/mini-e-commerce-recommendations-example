@@ -33,7 +33,6 @@ async def recommend_for_user(user_id: str, _=Depends(get_current_user)):
         pid = str(it.get("product_id"))
         interacted_ids.add(pid)
 
-    print("ЕСТЬ РАНКЕД!!!!")
     # Fallback: if no personalized recs, return popular items by positive interaction weight
     if not ranked:
         pipeline = [
